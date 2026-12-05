@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 
 body { 
     font-family: 'Inter', sans-serif; 
@@ -56,3 +56,10 @@ body {
 .hero-heritage { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/destinations/khajuraho/the_kandariya_khajuraho.jpg'); }
 .hero-escape { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/destinations/khajuraho/kandariya_mahadev_temple_khajuraho.jpg'); }
 .hero-zen { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/destinations/khajuraho/devi_jagdambi_temple_khajuraho.jpg'); }
+
+/* Accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #b91c1c; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
