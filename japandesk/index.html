@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>カジュラホ公認日本語ガイド — Divine Destinations Japan Desk</title>
+    <link rel="canonical" href="https://shivendra15.github.io/divinedestinationskhajurahotourandtravels/japandesk/">
     <meta name="description" content="インド政府公認ガイドによるカジュラホ日本語ツアー。安心の専用車手配、明朗会計、LINEで簡単予約。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
     <link rel="icon" type="image/png" href="../images/logos/dd.png">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/tailwind.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <style>
@@ -112,7 +116,6 @@
     <!-- ===== DEVELOPMENT BANNER (Same as English) ===== -->
     <div style="background: #000; color: #fff; padding: 12px; text-align: center; font-family: sans-serif; border-bottom: 2px solid #b91c1c; z-index: 9999; position: relative;">
         <p style="margin: 0; font-size: 14px; letter-spacing: 1px;">
-            <span style="color: #ff0; font-weight: bold;">● サイト制作中 / Under Development</span>
             <a href="../index.html" style="color: #25D366; font-weight: bold; text-decoration: none;">● English Homepage / 英語ページへ戻る</a>
             <br>
             ご予約・お問い合わせ (Bookings): 
@@ -139,14 +142,14 @@
                     <img src="../images/logos/dd.png" alt="Divine Destinations" class="h-20 w-auto object-contain transition-transform hover:scale-105">
                 </a>
             </div>
-            <div class="hidden md:flex space-x-12 text-[16px] font-medium uppercase tracking-widest text-gray-800">
+            <div class="hidden lg:flex space-x-8 xl:space-x-12 text-[16px] font-medium uppercase tracking-widest text-gray-800">
                 <a href="#tours-jp" class="nav-link hover:text-brand-red">ツアー</a>
                 <a href="#guarantees-jp" class="nav-link hover:text-brand-red">安心宣言</a>
                 <a href="#reviews-jp" class="nav-link hover:text-brand-red">お客様の声</a>
                 <a href="#contact-jp" class="nav-link hover:text-brand-red">お問い合わせ</a>
             </div>
-            <a href="#contact-jp" class="hidden md:block bg-brand-red text-white px-8 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all shadow-md">予約する</a>
-            <button id="menuBtnJp" class="md:hidden text-gray-800 text-3xl p-2"><i class="fas fa-bars"></i></button>
+            <a href="#contact-jp" class="hidden lg:block bg-brand-red text-white px-8 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all shadow-md">予約する</a>
+            <button id="menuBtnJp" class="lg:hidden text-gray-800 text-3xl p-2"><i class="fas fa-bars"></i></button>
         </div>
         <div id="mobileMenuJp" class="hidden md:hidden bg-white border-t border-gray-100 px-8 py-8">
             <div class="flex flex-col gap-8 text-[18px] font-bold uppercase tracking-widest text-gray-800">
@@ -165,15 +168,13 @@
     <section class="relative h-[85vh] flex items-center text-white text-left overflow-hidden">
 
         <!-- OPTION A: VIDEO HERO (Currently Active) -->
-        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover scale-125 blur-2xl opacity-60">
-            <source src="../images/videos/khajuraho_wg.mp4" type="video/mp4">
-        </video>
-        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-contain z-[1]">
+        <img src="../images/videos/khajuraho_poster.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-125 blur-2xl opacity-60">
+        <video autoplay muted loop playsinline preload="metadata" poster="../images/videos/khajuraho_poster.jpg" aria-label="Khajuraho temples" class="absolute inset-0 w-full h-full object-contain z-[1]">
             <source src="../images/videos/khajuraho_wg.mp4" type="video/mp4">
         </video>
 
         <!-- OPTION B: IMAGE HERO (Inactive — uncomment to use, comment video above) -->
-        <!-- <img src="../images/destinations/khajuraho/the_kandariya_khajuraho.jpg" class="absolute inset-0 w-full h-full object-cover"> -->
+        <!-- <img alt="The kandariya khajuraho" src="../images/destinations/khajuraho/the_kandariya_khajuraho.jpg" class="absolute inset-0 w-full h-full object-cover"> -->
 
         <!-- Dark Overlay -->
         <div class="absolute inset-0 bg-black/40 z-[2]"></div>
@@ -384,16 +385,16 @@
         <p class="text-gray-600 text-lg mb-8">ご希望の日程、人数、行きたい場所を日本語でお送りください。</p>
 
         <!-- LINE Button -->
-        <!-- <a href="https://line.me/ti/p/PLACEHOLDER" class="line-button" target="_blank"> -->
-        <a href="https://line.me/ti/p/himmuinfinity" target="_blank" class="flex flex-col items-center">
+        <!-- <a href="https://line.me/ti/p/PLACEHOLDER" class="line-button" target="_blank" rel="noopener"> -->
+        <a href="https://line.me/ti/p/himmuinfinity" target="_blank" rel="noopener" class="flex flex-col items-center">
             <i class="fab fa-line mr-2"></i>LINEで友達追加・相談する
         </a>
 
         <br><br>
 
         <!-- WhatsApp Secondary -->
-        <!-- <a href="https://wa.me/917703870990" class="text-[#25D366] text-sm font-medium hover:underline" target="_blank"> -->
-        <a href="https://wa.me/917703870990" target="_blank" class="flex flex-col items-center">
+        <!-- <a href="https://wa.me/917703870990" class="text-[#25D366] text-sm font-medium hover:underline" target="_blank" rel="noopener"> -->
+        <a href="https://wa.me/917703870990" target="_blank" rel="noopener" class="flex flex-col items-center">
             <i class="fab fa-whatsapp mr-1"></i>WhatsAppでのお問い合わせはこちら
         </a>
 
@@ -489,7 +490,7 @@
     <!-- FOOTER (Same style as English)                         -->
     <!-- ═══════════════════════════════════════════════════════ -->
     <footer class="bg-white py-20 border-t border-gray-100 text-center">
-        <img loading="lazy" src="../images/logos/dd.png" class="h-12 mx-auto opacity-50 mb-8">
+        <img alt="Divine Destinations" loading="lazy" src="../images/logos/dd.png" class="h-12 mx-auto opacity-50 mb-8">
         <div class="text-gray-500 text-[12px] mb-16 uppercase tracking-[0.3em]">
             <p>Khajuraho, Madhya Pradesh, India</p>
             <!-- <p class="mt-3"><a href="../index.html" class="text-brand-red font-bold hover:underline">English Homepage: 英語ページへ戻る</a></p> -->
@@ -497,17 +498,17 @@
         </div>
         <div class="flex justify-center gap-8 md:gap-16 mb-20 border-t border-gray-50 pt-16 px-4">
             <!-- Instagram QR -->
-            <a href="https://www.instagram.com/@DIVINEDESTINATIONSKHAJURAHO" target="_blank" class="flex flex-col items-center">
+            <a href="https://www.instagram.com/@DIVINEDESTINATIONSKHAJURAHO" target="_blank" rel="noopener" class="flex flex-col items-center">
                 <img loading="lazy" src="../images/logos/qr-instagram.png" alt="Instagram" class="h-36 w-36 mb-4 border p-2 rounded-sm shadow-sm">
                 <i class="fab fa-instagram text-brand-red text-xl"></i>
             </a>
             <!-- LINE QR -->
-            <a href="https://line.me/ti/p/himmuinfinity" target="_blank" class="flex flex-col items-center">
+            <a href="https://line.me/ti/p/himmuinfinity" target="_blank" rel="noopener" class="flex flex-col items-center">
                 <img loading="lazy" src="../images/logos/qr-line.png" alt="LINE" class="h-36 w-36 mb-4 border p-2 rounded-sm shadow-sm">
                 <i class="fab fa-line text-brand-red text-xl"></i>
             </a>
             <!-- WhatsApp QR -->
-            <a href="https://wa.me/917703870990" target="_blank" class="flex flex-col items-center">
+            <a href="https://wa.me/917703870990" target="_blank" rel="noopener" class="flex flex-col items-center">
                 <img loading="lazy" src="../images/logos/qr-whatsapp.png" alt="WhatsApp" class="h-36 w-36 mb-4 border p-2 rounded-sm shadow-sm">
                 <i class="fab fa-whatsapp text-brand-red text-xl"></i>
             </a>
@@ -530,7 +531,7 @@
         <!-- Title -->
         <p id="galleryTitle" style="color:#fff; font-size:16px; font-weight:600; margin-bottom:15px;"></p>
         <!-- Image -->
-        <img id="galleryImage" src="" style="max-width:85%; max-height:70vh; object-fit:contain; border-radius:4px;">
+        <img id="galleryImage" alt="" src="" style="max-width:85%; max-height:70vh; object-fit:contain; border-radius:4px;">
         <!-- Counter -->
         <p id="galleryCounter" style="color:#aaa; font-size:13px; margin-top:15px;"></p>
         <!-- Navigation Arrows -->
