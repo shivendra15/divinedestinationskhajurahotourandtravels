@@ -404,24 +404,32 @@
         <div class="container mx-auto px-6 max-w-4xl text-center">
             <h4 class="text-brand-red font-bold tracking-[0.3em] text-[11px] uppercase mb-4">Consultation</h4>
             <h2 class="text-4xl font-light italic mb-16 uppercase">Plan Your Discovery</h2>
-            <form id="inquiryForm" class="bg-white p-8 md:p-12 shadow-2xl border border-gray-100 rounded-sm text-left grid gap-6 md:grid-cols-2">
-                <label class="block text-sm font-semibold text-gray-700">Name / お名前<input name="name" required autocomplete="name" class="mt-2 w-full border border-gray-300 rounded-sm px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-red-700"></label>
-                <label class="block text-sm font-semibold text-gray-700">Email / メール<input name="email" type="email" required autocomplete="email" class="mt-2 w-full border border-gray-300 rounded-sm px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-red-700"></label>
-                <label class="block text-sm font-semibold text-gray-700">Journey / ご希望のツアー<select name="tour" class="mt-2 w-full border border-gray-300 rounded-sm px-4 py-3 font-normal bg-white focus:outline-none focus:ring-2 focus:ring-red-700">
-                    <option>Imperial Classics (Golden Triangle)</option><option>The Buddhist Pilgrimage</option><option>The Spiritual Path</option><option>Sacred Bundelkhand / Khajuraho</option><option>Wildlife Safari</option><option>Beyond Borders (International)</option><option>Custom / Not sure yet</option></select></label>
-                <div class="grid grid-cols-2 gap-4">
-                    <label class="block text-sm font-semibold text-gray-700">Travel date / 出発日<input name="date" type="month" class="mt-2 w-full border border-gray-300 rounded-sm px-3 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-red-700"></label>
-                    <label class="block text-sm font-semibold text-gray-700">Travellers / 人数<input name="pax" type="number" min="1" value="2" class="mt-2 w-full border border-gray-300 rounded-sm px-3 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-red-700"></label>
-                </div>
-                <label class="block text-sm font-semibold text-gray-700 md:col-span-2">Message / ご要望<textarea name="message" rows="4" class="mt-2 w-full border border-gray-300 rounded-sm px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-red-700"></textarea></label>
-                <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    <button type="submit" data-via="line" class="bg-brand-red text-white px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all"><i class="fab fa-line mr-2"></i>LINE</button>
-                    <button type="submit" data-via="whatsapp" class="border border-gray-900 text-gray-900 px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-gray-900 hover:text-white transition-all"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</button>
-                    <button type="submit" data-via="email" class="border border-gray-900 text-gray-900 px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-gray-900 hover:text-white transition-all"><i class="far fa-envelope mr-2"></i>Email</button>
-                </div>
-                <p id="lineNotice" role="status" aria-live="polite" class="md:col-span-2 hidden bg-green-50 border border-green-200 text-green-800 text-sm px-4 py-3 rounded-sm"></p>
-                <p class="md:col-span-2 text-xs text-gray-500">Prefer a form? <a href="https://forms.gle/Ugw69FveSPQFCa2d8" target="_blank" rel="noopener" class="text-brand-red underline">Open our Google Form</a> · LINE: <a href="https://line.me/ti/p/himmuinfinity" target="_blank" rel="noopener" class="text-brand-red underline">himmuinfinity</a></p>
-            </form>
+            <!-- ═══ INQUIRY FORM: your Google Form. Answers are saved in your Google account and ═══
+                 ═══ emailed to you by Google. No other service sees them. See GOOGLE-FORM-SETUP.md ═══ -->
+
+            <!-- STEP A (active now): a button that opens your Google Form in a new tab. -->
+            <div class="bg-white p-10 md:p-14 shadow-2xl border border-gray-100 rounded-sm">
+                <p class="text-gray-600 mb-1">ご旅行のご相談・ご予約は、こちらのフォームからお送りください。</p>
+                <p class="text-gray-600 mb-10">Tell us about your journey, or leave a review, and we will reply personally.</p>
+                <a href="https://forms.gle/Ugw69FveSPQFCa2d8" target="_blank" rel="noopener" class="inline-block bg-brand-red text-white px-10 py-5 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all shadow-md"><i class="far fa-file-alt mr-2"></i>Open Inquiry Form / フォームを開く</a>
+            </div>
+
+            <!-- STEP B (optional, later): show the form directly on this page.
+                 1. Replace PASTE_YOUR_FORM_ID below with the ID from your embed link (GOOGLE-FORM-SETUP.md, step 4).
+                 2. Delete the whole STEP A block above.
+                 3. Delete the two comment-marker lines directly above and below this block. -->
+            <!--
+            <div class="bg-white p-3 shadow-2xl border border-gray-100 rounded-sm">
+                <iframe src="https://docs.google.com/forms/d/e/PASTE_YOUR_FORM_ID/viewform?embedded=true" title="Inquiry form / お問い合わせフォーム" width="100%" height="1100" frameborder="0" marginheight="0" marginwidth="0" loading="lazy">Loading… / 読み込み中…</iframe>
+                <p class="text-xs text-gray-500 py-3">Form not showing? / 表示されない場合は <a href="https://forms.gle/Ugw69FveSPQFCa2d8" target="_blank" rel="noopener" class="text-brand-red underline">open it here / こちら</a></p>
+            </div>
+            -->
+            <p class="mt-12 mb-4 text-sm text-gray-500 uppercase tracking-widest">Or chat with us directly / チャットでのお問い合わせ</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
+                <a href="https://line.me/ti/p/himmuinfinity" target="_blank" rel="noopener" class="bg-brand-red text-white px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all"><i class="fab fa-line mr-2"></i>LINE</a>
+                <a href="https://wa.me/917703870990" target="_blank" rel="noopener" class="border border-gray-900 text-gray-900 px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-gray-900 hover:text-white transition-all"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+                <a href="mailto:hello.divinedestinations@gmail.com" class="border border-gray-900 text-gray-900 px-6 py-4 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-gray-900 hover:text-white transition-all"><i class="far fa-envelope mr-2"></i>Email</a>
+            </div>
         </div>
     </section>
 
