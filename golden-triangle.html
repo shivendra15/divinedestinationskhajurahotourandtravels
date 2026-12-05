@@ -3,15 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <title>Imperial Classics — Golden Triangle | Divine Destinations</title> -->
+    <!-- <title>Imperial Classics — Golden Triangle | Divine Destinations</title>
+    <link rel="canonical" href="https://shivendra15.github.io/divinedestinationskhajurahotourandtravels/golden-triangle.html"> -->
     <title>Imperial Classics — 帝国の遺産 Golden Triangle Private Tours</title>
     
     <meta name="description" content="10 curated Golden Triangle journeys through Delhi, Agra, and Jaipur. Private guided tours by an All-India Licensed Guide. Japan Desk available.">
     <meta property="og:title" content="Imperial Classics — Golden Triangle | Divine Destinations">
-    <meta property="og:image" content="images/destinations/delhi/qutub_minar_night_1.jpg">
+    <meta property="og:image" content="https://shivendra15.github.io/divinedestinationskhajurahotourandtravels/images/destinations/delhi/qutub_minar_night_1.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
     <link rel="icon" type="image/png" href="images/logos/dd.png">
     
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <!-- STYLES -->
@@ -27,15 +31,15 @@
                     <img src="images/logos/dd.png" alt="Divine Destinations" class="h-20 w-auto object-contain transition-transform hover:scale-105">
                 </a>
             </div>
-            <div class="hidden md:flex space-x-12 text-[16px] font-medium uppercase tracking-widest text-gray-800">
+            <div class="hidden lg:flex space-x-8 xl:space-x-12 text-[16px] font-medium uppercase tracking-widest text-gray-800">
                 <a href="index.html#journeys" class="nav-link hover:text-brand-red">All Journeys</a>
                 <a href="index.html#gallery" class="nav-link hover:text-brand-red">Visual Story</a>
                 <a href="index.html#about" class="nav-link hover:text-brand-red">The Founder</a>
             </div>
-            <a href="index.html#inquiry" class="hidden md:block bg-brand-red text-white px-8 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all shadow-md">Inquiry</a>
-            <button id="menuBtn" class="md:hidden text-gray-800 text-3xl p-2"><i class="fas fa-bars"></i></button>
+            <a href="index.html#inquiry" class="hidden lg:block bg-brand-red text-white px-8 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-black transition-all shadow-md">Inquiry</a>
+            <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden text-gray-800 text-3xl p-2"><i class="fas fa-bars"></i></button>
         </div>
-        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-8 py-8">
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-8 py-8">
             <div class="flex flex-col gap-8 text-[18px] font-bold uppercase tracking-widest text-gray-800">
                 <a href="index.html#journeys" class="hover:text-brand-red">All Journeys</a>
                 <a href="index.html#gallery" class="hover:text-brand-red">Visual Story</a>
@@ -65,14 +69,14 @@
                 <!-- GT-01: The Emperor's Path -->
                 <div id="gt01" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <!-- <div class="relative overflow-hidden h-80">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover" style="object-position: center 30%;">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover" style="object-position: center 30%;">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-01 | 5 Days</span>
                     </div> -->
                     <div class="relative overflow-hidden h-80">
-                        <div class="tile-img" id="gt01-img1"><img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover"></div>
-                        <div class="tile-img hidden-img" id="gt01-img2"><img src="images/destinations/delhi/indiagate.jpg" class="w-full h-full object-cover"></div>
-                        <div class="tile-img hidden-img" id="gt01-img3"><img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover"></div>
+                        <div class="tile-img" id="gt01-img1"><img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover"></div>
+                        <div class="tile-img hidden-img" id="gt01-img2"><img alt="India Gate at night" src="images/destinations/golden-triangle/t1_IndiaGateNight.jpg" class="w-full h-full object-cover"></div>
+                        <div class="tile-img hidden-img" id="gt01-img3"><img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover"></div>
                     </div>
                     <div class="p-8">
                         <h3 class="text-2xl font-bold mb-2">The Emperor's Path</h3>
@@ -107,7 +111,7 @@
                 <!-- GT-02: The Heritage Silhouette -->
                 <div id="gt02" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-02 | 3 Days</span>
                     </div>
                     <div class="p-8">
@@ -144,7 +148,7 @@
                 <div id="gt03" class="bg-white border-2 border-brand-red shadow-xl hover:shadow-2xl transition-all md:col-span-2">
                     <div class="grid grid-cols-1 md:grid-cols-2">
                         <div class="relative overflow-hidden h-full min-h-[300px]">
-                            <img src="images/destinations/delhi/qutub_minar_night.jpg" class="w-full h-full object-cover">
+                            <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night.jpg" class="w-full h-full object-cover">
                             <span class="absolute top-4 left-4 bg-brand-red text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">Signature Tour | 7 Days</span>
                         </div>
                         <div class="p-10">
@@ -183,7 +187,7 @@
                 <!-- GT-04: The River of Life -->
                 <div id="gt04" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-04 | 8 Days</span>
                     </div>
                     <div class="p-8">
@@ -219,7 +223,7 @@
                 <!-- GT-05: The Jungle King's Heritage -->
                 <div id="gt05" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-05 | 6 Days</span>
                     </div>
                     <div class="p-8">
@@ -255,7 +259,7 @@
                 <!-- GT-06: The Shimmering Mirage -->
                 <div id="gt06" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-06 | 7 Days</span>
                     </div>
                     <div class="p-8">
@@ -291,7 +295,7 @@
                 <!-- GT-07: The Vedic Path -->
                 <div id="gt07" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-07 | 7 Days</span>
                     </div>
                     <div class="p-8">
@@ -327,7 +331,7 @@
                 <!-- GT-08: The Path of the Lotus -->
                 <div id="gt08" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-08 | 9 Days</span>
                     </div>
                     <div class="p-8">
@@ -363,7 +367,7 @@
                 <!-- GT-09: Bundelkhand Secrets -->
                 <div id="gt09" class="bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all">
                     <div class="relative overflow-hidden h-64">
-                        <img src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
+                        <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night_1.jpg" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-black/70 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-09 | 6 Days</span>
                     </div>
                     <div class="p-8">
@@ -400,7 +404,7 @@
                 <div id="gt10" class="bg-white border-2 border-gray-900 shadow-xl hover:shadow-2xl transition-all md:col-span-2">
                     <div class="grid grid-cols-1 md:grid-cols-2">
                         <div class="relative overflow-hidden h-full min-h-[300px]">
-                            <img src="images/destinations/delhi/qutub_minar_night.jpg" class="w-full h-full object-cover">
+                            <img alt="Qutub minar night" src="images/destinations/delhi/qutub_minar_night.jpg" class="w-full h-full object-cover">
                             <span class="absolute top-4 left-4 bg-black text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1">GT-10 | The Grand Odyssey | 14 Days</span>
                         </div>
                         <div class="p-10">
@@ -457,7 +461,7 @@
 
     <!-- FOOTER -->
     <footer class="bg-white py-16 border-t border-gray-100 text-center">
-        <img src="images/logos/dd.png" class="h-10 mx-auto grayscale opacity-40 mb-6">
+        <img alt="Divine Destinations" src="images/logos/dd.png" class="h-10 mx-auto grayscale opacity-40 mb-6">
         <p class="text-gray-400 text-[10px] uppercase tracking-[0.3em] mb-4">Bridging Worlds, Discovering Hearts</p>
         <p class="text-gray-300 text-[10px] uppercase tracking-widest italic">&copy; 2024 Divine Destinations. All Rights Reserved.</p>
     </footer>
